@@ -1,32 +1,33 @@
-# 🍳 Let's Cook
+# Let’s Cook | Recipe Management Frontend
 
-Welcome to **Let’s Cook** – your friendly kitchen companion!  
-This is a clean and simple recipe website designed to help you find, learn, and cook your favorite meals with ease.
+A browser-based recipe management prototype built with HTML, CSS and modular vanilla JavaScript. It explores client-side state, multi-page navigation and interactive recipe workflows.
 
----
+## What it implements
 
-## 🌟 Features
+- Browse popular/latest recipes and search by recipe name or ingredient.
+- Add or edit recipes with ingredients and images; view recipe details.
+- Save favorites and manage personal recipes.
+- Sign up, sign in, switch user/admin views and manage profile data via localStorage.
 
-- 🥗 Browse a wide range of delicious recipes  
-- 🕒 Easy-to-follow steps and quick prep time  
-- 🔍 Search and filter recipes  
-- 📱 Responsive design for all screen sizes  
-- 🍰 Add your own recipes *(optional if supported)*
+## Source layout
 
+- [`lets-cook/index.html`](lets-cook/index.html) — Home page.
+- [`lets-cook/AddProduct.html`](lets-cook/AddProduct.html) — Recipe form.
+- [`lets-cook/js/add.js`](lets-cook/js/add.js) — Recipe validation, editing and persistence.
+- [`lets-cook/js/shared.js`](lets-cook/js/shared.js) — Shared navigation, search and favorites logic.
+- [`lets-cook/Recipes.html`](lets-cook/Recipes.html) — Recipe listing.
 
----
+## Getting started
 
-## 🔧 Technologies Used
+Serve the site locally so browser JavaScript modules can load:
 
-- **HTML**  
-- **CSS**  
-- **JavaScript**  
-*(Add more if you used frameworks like React, Bootstrap, etc.)*
+```bash
+cd lets-cook
+python -m http.server 8000
+```
 
----
+Open `http://localhost:8000` in your browser.
 
-## 🚀 Getting Started
+## Scope and limitations
 
-1. Clone the repo  
-   ```bash
-   git clone https://github.com/Youssef1111111111/Lets-Cook.git
+This is a frontend-only prototype. Browser storage and client-side role checks are not secure authentication or a shared database; use dummy account data.
